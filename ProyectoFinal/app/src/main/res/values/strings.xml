@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Refugio Médico</string>
+    <string name="app_logo">Logo de Refugio Médico</string>
+    <string name="title_activity_seleccion_refugio">SeleccionRefugioActivity</string>
+
+    <string name="navigation_drawer_open">Abrir menú de navegación</string>
+    <string name="navigation_drawer_close">Cerrar menú de navegación</string>
+</resources>

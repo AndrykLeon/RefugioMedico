@@ -1,0 +1,5 @@
+Medicinas:
+- Paracetamol: 50 unidades
+- Ibuprofeno: 30 unidades  
+- Amoxicilina: 20 unidades
+- Suero fisiológico: 15 litros

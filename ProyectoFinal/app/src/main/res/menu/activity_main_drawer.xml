@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Inicio (Lista)" />
+        <item
+            android:id="@+id/nav_upload"
+            android:icon="@drawable/subir"
+            android:title="Subir Datos" />
+        <item
+            android:id="@+id/nav_download"
+            android:icon="@drawable/descargar"
+            android:title="Bajar Datos" />
+        <item
+            android:id="@+id/nav_change_refugio"
+            android:icon="@android:drawable/ic_menu_mapmode"
+            android:title="Cambiar de Refugio" />
+        <item
+            android:id="@+id/nav_help"
+            android:icon="@android:drawable/ic_menu_help"
+            android:title="Ayuda y Recursos" />
+    </group>
+
+    <item android:title="Refugio:">
+        <menu>
+
+            <item
+                android:id="@+id/nav_bitacora"
+                android:icon="@android:drawable/ic_menu_edit"
+                android:title="Bitácora" />
+            <item
+                android:id="@+id/nav_delete_refugio"
+                android:icon="@android:drawable/ic_menu_delete"
+                android:title="Eliminar este refugio"
+                android:iconTint="#D32F2F"
+                android:textColor="#D32F2F"/>
+        </menu>
+    </item>
+
+    <item android:title="Sesión">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_lock_power_off"
+                android:title="Cerrar Sesión" />
+        </menu>
+    </item>
+</menu>

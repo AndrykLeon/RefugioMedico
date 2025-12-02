@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "98936912126",
+    "firebase_url": "https://bdrefugio-6b74b-default-rtdb.firebaseio.com",
+    "project_id": "bdrefugio-6b74b",
+    "storage_bucket": "bdrefugio-6b74b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:98936912126:android:1f476882fe6e763788cdaf",
+        "android_client_info": {
+          "package_name": "com.example.proyectofinal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjNr2v0mo5fPGrGSAT2RTUgOTtewSjwXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

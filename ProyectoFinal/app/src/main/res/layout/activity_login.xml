@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center"
+    android:background="@color/background"> <!-- Tu color gris claro -->
+
+    <!-- Logo de la App -->
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@android:drawable/ic_menu_myplaces"
+        app:tint="@color/primary"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="REFUGIO MÉDICO"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_variant"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- Tarjeta del Formulario -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@android:drawable/dialog_holo_light_frame"
+        android:backgroundTint="@color/surface"
+        android:padding="24dp"
+        android:elevation="4dp">
+
+        <!-- Campo Usuario -->
+        <EditText
+            android:id="@+id/txtUsername"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Usuario"
+            android:inputType="text"
+            android:drawableStart="@android:drawable/ic_menu_edit"
+            android:drawablePadding="12dp"
+            android:minHeight="48dp"/>
+
+        <!-- Campo Contraseña -->
+        <EditText
+            android:id="@+id/txtPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contraseña"
+            android:inputType="textPassword"
+            android:layout_marginTop="16dp"
+            android:drawableStart="@android:drawable/ic_secure"
+            android:drawablePadding="12dp"
+            android:minHeight="48dp"/>
+
+        <!-- Botón Ingresar -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="INGRESAR"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/primary"
+            android:textColor="@color/surface"/>
+
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:indeterminateTint="@color/secondary"
+        android:visibility="gone"/>
+
+    <!-- Botón Oculto para Crear Admin (Setup inicial) -->
+    <!-- Cambia visibility a "visible" si necesitas crear el usuario en Firebase -->
+    <Button
+        android:id="@+id/btnRegistrarAdmin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Crear Admin (Debug)"
+        android:textSize="12sp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/secondary"/>
+
+</LinearLayout>
